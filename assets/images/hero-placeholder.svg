@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="55%" stop-color="#EDE4D6"/>
+      <stop offset="100%" stop-color="#E1D6C5"/>
+    </linearGradient>
+    <radialGradient id="sunlight" cx="0.22" cy="0.18" r="0.72">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#F7EFE3" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#DCCFBC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageShadow" cx="0.82" cy="0.72" r="0.55">
+      <stop offset="0%" stop-color="#7C8E72" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7C8E72" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="archFill" x1="300" y1="120" x2="300" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6F0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F0E7D9" stop-opacity="0.78"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Warm ivory plaster background -->
+  <rect width="600" height="800" fill="url(#wall)"/>
+  <rect width="600" height="800" fill="url(#sunlight)"/>
+  <rect width="600" height="800" fill="url(#sageShadow)"/>
+
+  <!-- Soft window shadow bars -->
+  <g opacity="0.22" filter="url(#softBlur)">
+    <polygon points="0,420 280,140 340,140 0,480" fill="#B9AA95"/>
+    <polygon points="0,560 420,140 500,140 0,640" fill="#B9AA95"/>
+  </g>
+
+  <!-- Delicate terracotta morning sun -->
+  <circle cx="445" cy="198" r="56" fill="#C47B63" opacity="0.26"/>
+  <circle cx="445" cy="198" r="32" fill="#C47B63" opacity="0.18"/>
+
+  <!-- Inner editorial arch frame -->
+  <path d="M98 710V330C98 218.438 188.438 128 300 128C411.562 128 502 218.438 502 330V710H98Z" fill="url(#archFill)" stroke="#7C8E72" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <!-- Organic botanical olive branch shadow -->
+  <g stroke="#5B6C52" stroke-width="1.6" stroke-linecap="round" opacity="0.48">
+    <path d="M476 708C454 612 404 510 302 396"/>
+    <path d="M418 552C382 544 356 520 348 492C380 496 408 520 418 552Z" fill="#7C8E72" fill-opacity="0.18"/>
+    <path d="M432 590C464 574 484 544 488 514C458 526 438 556 432 590Z" fill="#7C8E72" fill-opacity="0.16"/>
+    <path d="M376 484C344 476 320 454 314 428C344 432 368 454 376 484Z" fill="#7C8E72" fill-opacity="0.18"/>
+    <path d="M392 508C420 494 440 468 442 440C416 450 398 476 392 508Z" fill="#7C8E72" fill-opacity="0.14"/>
+    <path d="M338 430C312 422 294 402 290 380C314 384 332 402 338 430Z" fill="#C47B63" fill-opacity="0.18" stroke="#A55E47"/>
+  </g>
+
+  <!-- Minimal ceramic vessel silhouette on subtle travertine ledge -->
+  <rect x="98" y="656" width="404" height="54" fill="#E3D7C5" opacity="0.65"/>
+  <path d="M214 656C214 624 226 600 242 586L242 562C242 558 245 554 250 554H272C277 554 280 558 280 562V586C296 600 308 624 308 656H214Z" fill="#FAF6F0" stroke="#7C6559" stroke-opacity="0.32" stroke-width="1.3"/>
+  <path d="M260 554C258 518 244 484 222 456" stroke="#6D7354" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+  <ellipse cx="230" cy="494" rx="18" ry="8" transform="rotate(-38 230 494)" fill="#7C8E72" fill-opacity="0.28"/>
+  <ellipse cx="256" cy="510" rx="16" ry="7" transform="rotate(28 256 510)" fill="#7C8E72" fill-opacity="0.24"/>
+
+  <!-- Centered tasteful portrait monogram placeholder -->
+  <g text-anchor="middle">
+    <circle cx="300" cy="316" r="56" fill="#FAF6F0" stroke="#38261E" stroke-opacity="0.14" stroke-width="1.2"/>
+    <circle cx="300" cy="316" r="46" stroke="#C47B63" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 5"/>
+    <text x="300" y="328" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#38261E" letter-spacing="2">M.A.</text>
+    <text x="300" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#5B4337" letter-spacing="3.2">YOUR PORTRAIT</text>
+    <text x="300" y="432" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#7C6559">Replace with your own photograph</text>
+  </g>
+</svg>

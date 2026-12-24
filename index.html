@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mouli Arora — Computer Science &amp; AI Student</title>
+  <meta name="description" content="Personal portfolio of Mouli Arora, a first-year B.Tech Computer Science and Artificial Intelligence student at Newton School of Technology, Rishihood University. Exploring technology, learning by doing, and creating with curiosity." />
+  <meta name="author" content="Mouli Arora" />
+  <meta name="theme-color" content="#FAF6F0" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mouli Arora — Exploring Technology, Creating Possibilities" />
+  <meta property="og:description" content="First-year Computer Science & AI student at Newton School of Technology, Rishihood University." />
+  <meta property="og:image" content="assets/images/mouli-photo.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Editorial Google Fonts: Fraunces (Display Serif) + Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle paper texture overlay for tactile editorial warmth -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Reading progress accent line -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       WELCOME PAGE (Editorial Intro Screen Before Portfolio Starts)
+       ===================================================================== -->
+  <section class="welcome-screen" id="welcomeScreen" aria-label="Welcome screen">
+    <div class="welcome-backdrop" aria-hidden="true">
+      <span class="welcome-wash welcome-wash--sage"></span>
+      <span class="welcome-wash welcome-wash--terracotta"></span>
+      <svg class="welcome-botanical welcome-botanical--left" viewBox="0 0 260 360" fill="none">
+        <path d="M220 350C208 265 162 175 68 62" stroke="#7C8E72" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+        <path d="M174 228C144 222 122 204 114 182C142 184 166 200 174 228Z" stroke="#7C8E72" stroke-width="1" opacity="0.34"/>
+        <path d="M188 260C214 246 232 222 234 198C210 206 192 230 188 260Z" stroke="#7C8E72" stroke-width="1" opacity="0.3"/>
+        <path d="M138 164C108 158 88 138 82 114C110 118 132 136 138 164Z" stroke="#C47B63" stroke-width="1" opacity="0.32"/>
+        <path d="M100 108C76 102 60 84 56 64C78 68 94 84 100 108Z" stroke="#7C8E72" stroke-width="1" opacity="0.28"/>
+      </svg>
+      <svg class="welcome-botanical welcome-botanical--right" viewBox="0 0 260 360" fill="none">
+        <path d="M40 10C58 102 108 196 196 300" stroke="#7C8E72" stroke-width="1" stroke-linecap="round" opacity="0.35"/>
+        <path d="M98 152C128 158 150 176 158 198C130 196 106 180 98 152Z" stroke="#C47B63" stroke-width="1" opacity="0.28"/>
+        <path d="M84 118C58 132 40 156 38 180C62 172 80 148 84 118Z" stroke="#7C8E72" stroke-width="1" opacity="0.3"/>
+        <path d="M134 218C164 224 184 244 190 268C162 264 140 246 134 218Z" stroke="#7C8E72" stroke-width="1" opacity="0.28"/>
+      </svg>
+    </div>
+
+    <div class="welcome-content">
+      <div class="welcome-crest" aria-hidden="true">
+        <span class="welcome-crest-ring"></span>
+        <span class="welcome-crest-monogram">M.A.</span>
+      </div>
+
+      <span class="welcome-kicker">Welcome</span>
+
+      <p class="welcome-title">
+        A quiet corner for<br />
+        <em>curiosity &amp; craft.</em>
+      </p>
+
+      <p class="welcome-subtitle">
+        You're entering the personal portfolio of <strong>Mouli Arora</strong> —
+        first-year Computer Science &amp; AI student exploring technology, creativity, and ideas.
+      </p>
+
+      <button type="button" class="btn btn-primary welcome-btn" id="enterPortfolioBtn">
+        <span>Enter Portfolio</span>
+        <svg class="btn-icon welcome-btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <p class="welcome-meta">Newton School of Technology · Rishihood University</p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       NAVIGATION HEADER
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Mouli Arora — Back to top">
+        <span class="brand-monogram" aria-hidden="true">M</span>
+        <span class="brand-name">Mouli Arora</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#exploring" class="nav-link">Exploring</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#beyond" class="nav-link">Beyond Tech</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#exploring" class="mobile-nav-link">Currently Exploring</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#beyond" class="mobile-nav-link">Beyond Technology</a></li>
+          <li><a href="#contact" class="mobile-nav-link mobile-nav-link--accent">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         HERO SECTION
+         =================================================================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <!-- Subtle organic background shapes (earthy, calm, no neon) -->
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="organic-wash organic-wash--sage"></span>
+        <span class="organic-wash organic-wash--terracotta"></span>
+        <svg class="botanical-trace botanical-trace--hero" viewBox="0 0 260 360" fill="none">
+          <path d="M220 350C208 265 162 175 68 62" stroke="#7C8E72" stroke-width="1" stroke-linecap="round" opacity="0.32"/>
+          <path d="M174 228C144 222 122 204 114 182C142 184 166 200 174 228Z" stroke="#7C8E72" stroke-width="1" opacity="0.28"/>
+          <path d="M188 260C214 246 232 222 234 198C210 206 192 230 188 260Z" stroke="#7C8E72" stroke-width="1" opacity="0.25"/>
+          <path d="M138 164C108 158 88 138 82 114C110 118 132 136 138 164Z" stroke="#C47B63" stroke-width="1" opacity="0.26"/>
+          <path d="M150 184C178 172 198 150 202 124C178 132 158 154 150 184Z" stroke="#7C8E72" stroke-width="1" opacity="0.22"/>
+          <path d="M100 108C76 102 60 84 56 64C78 68 94 84 100 108Z" stroke="#7C8E72" stroke-width="1" opacity="0.24"/>
+          <path d="M112 122C136 112 152 94 156 72C136 78 120 96 112 122Z" stroke="#C47B63" stroke-width="1" opacity="0.22"/>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill reveal" style="--delay: 0ms;">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Computer Science &amp; AI Student</span>
+          </div>
+
+          <p class="hero-greeting reveal" style="--delay: 80ms;">Hey, I'm Mouli Arora.</p>
+
+          <h1 class="hero-title reveal" id="hero-headline" style="--delay: 160ms;">
+            Exploring Technology,<br />
+            <em>Creating Possibilities.</em>
+          </h1>
+
+          <p class="hero-intro reveal" style="--delay: 240ms;">
+            I'm a first-year Computer Science and AI student, curious about how technology works
+            and passionate about learning, building, and exploring new ideas.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 320ms;">
+            <a href="#about" class="btn btn-primary">
+              <span>Explore My Journey</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4.5V15.5M10 15.5L5.5 11M10 15.5L14.5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-meta reveal" style="--delay: 400ms;">
+            <span class="meta-item">Newton School of Technology, Rishihood University</span>
+            <span class="meta-separator" aria-hidden="true">·</span>
+            <span class="meta-item">First Year B.Tech</span>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTOGRAPH -->
+        <div class="hero-visual reveal" style="--delay: 200ms;">
+          <figure class="portrait-frame">
+            <div class="portrait-arch">
+              <img
+                src="assets/images/mouli-photo.jpg"
+                alt="Portrait of Mouli Arora smiling in soft natural daylight"
+                class="portrait-image"
+                width="1500"
+                height="2000"
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="caption-accent" aria-hidden="true"></span>
+              <span>Mouli Arora · First Year, B.Tech CS &amp; AI</span>
+            </figcaption>
+          </figure>
+
+          <!-- Delicate floating note card -->
+          <div class="hero-note" aria-hidden="true">
+            <span class="hero-note-kicker">Currently</span>
+            <span class="hero-note-text">Learning Python, CS &amp; AI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll hint -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About section">
+        <span class="scroll-cue-line"></span>
+        <span class="scroll-cue-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT ME SECTION
+         =================================================================== -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-aside reveal">
+            <span class="section-index">01 — About Me</span>
+            <h2 class="section-title" id="about-heading">
+              Curiosity at the<br />
+              <em>start of the path.</em>
+            </h2>
+            <p class="about-quote">
+              “Learning by doing, asking thoughtful questions, and leaving room for creativity.”
+            </p>
+            <div class="about-pillars" aria-label="Core values">
+              <div class="pillar-chip">First-Year Perspective</div>
+              <div class="pillar-chip">Curious Learner</div>
+              <div class="pillar-chip">Creative Spirit</div>
+            </div>
+          </div>
+
+          <div class="about-body reveal" style="--delay: 120ms;">
+            <p class="lead-paragraph">
+              I'm Mouli Arora, currently pursuing B.Tech in Computer Science and Artificial Intelligence
+              at Newton School of Technology, Rishihood University.
+            </p>
+            <p>
+              I'm at the beginning of my technical journey, exploring programming, computer science
+              fundamentals, and artificial intelligence.
+            </p>
+            <p>
+              I believe in learning by doing, asking questions, experimenting with ideas, and
+              continuously improving myself.
+            </p>
+            <p>
+              Apart from technology, I enjoy cooking, painting, and sketching. These creative
+              interests allow me to explore different perspectives and express myself.
+            </p>
+
+            <div class="about-highlights">
+              <article class="highlight-card">
+                <span class="highlight-label">Degree</span>
+                <p class="highlight-value">B.Tech, CS &amp; AI</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-label">University</span>
+                <p class="highlight-value">Rishihood University</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-label">Stage</span>
+                <p class="highlight-value">First Year · Exploring</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION TIMELINE SECTION
+         =================================================================== -->
+    <section class="section section--linen education" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 — Education</span>
+          <h2 class="section-title" id="education-heading">
+            Academic <em>Journey</em>
+          </h2>
+          <p class="section-subtitle">
+            Where I'm building my foundations and shaping how I think about technology and the world.
+          </p>
+        </div>
+
+        <ol class="timeline" id="educationTimeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot timeline-dot--active"></span>
+            </div>
+            <article class="timeline-card">
+              <div class="timeline-card-top">
+                <span class="status-badge status-badge--sage">First Year | Currently Pursuing</span>
+                <span class="timeline-tag">Undergraduate</span>
+              </div>
+              <h3 class="timeline-title">B.Tech – Computer Science and Artificial Intelligence</h3>
+              <p class="timeline-institution">Newton School of Technology, Rishihood University</p>
+              <p class="timeline-description">
+                Building early foundations in programming, computer science, systems thinking, and
+                artificial intelligence through hands-on coursework and active curiosity.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal" style="--delay: 140ms;">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <article class="timeline-card">
+              <div class="timeline-card-top">
+                <span class="status-badge status-badge--neutral">Completed Class 10 and Class 12</span>
+                <span class="timeline-tag">Schooling</span>
+              </div>
+              <h3 class="timeline-title">Delhi Public School, Roorkee, Uttarakhand</h3>
+              <p class="timeline-institution">Senior Secondary &amp; Secondary Education</p>
+              <p class="timeline-description">
+                Completed Class 10 and Class 12, cultivating curiosity, discipline, and a balance
+                between analytical subjects and creative interests.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TECHNICAL SKILLS (LEARNING AREAS) SECTION
+         =================================================================== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">03 — Technical Skills</span>
+            <h2 class="section-title" id="skills-heading">
+              Developing <em>Foundations</em>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            An honest snapshot of the technical areas I'm actively learning and growing into —
+            framed as curiosity in motion, not mastery.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card reveal" style="--delay: 0ms;">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M8 9L4 12L8 15M16 9L20 12L16 15M13.5 6L10.5 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="skill-phase">Learning</span>
+            </div>
+            <h3 class="skill-category">Programming</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Python</span>
+                <span class="skill-note">Currently Learning</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Computer Science -->
+          <article class="skill-card reveal" style="--delay: 80ms;">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--olive" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="5" width="16" height="12" rx="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M9 20H15M12 17V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="skill-phase">Foundations</span>
+            </div>
+            <h3 class="skill-category">Computer Science</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Computer Science Fundamentals</span>
+              </li>
+              <li>
+                <span class="skill-name">Programming Logic</span>
+              </li>
+              <li>
+                <span class="skill-name">Problem Solving</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Artificial Intelligence -->
+          <article class="skill-card reveal" style="--delay: 160ms;">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="5" cy="7" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="19" cy="7" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="5" cy="17" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="19" cy="17" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6.6 8.1L9.6 10.3M17.4 8.1L14.4 10.3M6.6 15.9L9.6 13.7M17.4 15.9L14.4 13.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="skill-phase">Exploring</span>
+            </div>
+            <h3 class="skill-category">Artificial Intelligence</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">AI Fundamentals</span>
+              </li>
+              <li>
+                <span class="skill-name">Understanding AI Concepts</span>
+              </li>
+              <li>
+                <span class="skill-name">Exploring AI Tools and Applications</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Systems & AI -->
+          <article class="skill-card reveal" style="--delay: 240ms;">
+            <div class="skill-card-head">
+              <div class="skill-icon skill-icon--warm" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4L4.5 8.2L12 12.4L19.5 8.2L12 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M4.5 12.2L12 16.4L19.5 12.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M4.5 16.2L12 20.4L19.5 16.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="skill-phase">Coursework</span>
+            </div>
+            <h3 class="skill-category">Systems &amp; AI</h3>
+            <ul class="skill-list">
+              <li>
+                <span class="skill-name">Systems and AI Essentials (S&amp;AI)</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="skills-footnote reveal">
+          Every line of code and every concept begins with curiosity — this space will naturally grow as I do.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MY LEARNING JOURNEY — "CURRENTLY EXPLORING"
+         =================================================================== -->
+    <section class="section section--sage-tint exploring" id="exploring" aria-labelledby="exploring-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 — My Learning Journey</span>
+          <h2 class="section-title" id="exploring-heading">
+            Currently <em>Exploring</em>
+          </h2>
+          <p class="section-subtitle">
+            Select any card to unfold a quiet note on what keeps me curious in each area.
+          </p>
+        </div>
+
+        <div class="explore-grid" role="list">
+          <article class="explore-card is-active reveal" role="listitem" data-explore-card tabindex="0" aria-expanded="true">
+            <div class="explore-top">
+              <span class="explore-num">01</span>
+              <span class="explore-toggle" aria-hidden="true"></span>
+            </div>
+            <h3 class="explore-title">Strengthening Python programming</h3>
+            <div class="explore-detail">
+              <p>
+                Getting comfortable with syntax, clean structure, and writing small programs that
+                turn abstract ideas into something readable and working.
+              </p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal" role="listitem" data-explore-card tabindex="0" aria-expanded="false" style="--delay: 70ms;">
+            <div class="explore-top">
+              <span class="explore-num">02</span>
+              <span class="explore-toggle" aria-hidden="true"></span>
+            </div>
+            <h3 class="explore-title">Learning programming logic and problem-solving</h3>
+            <div class="explore-detail">
+              <p>
+                Practicing how to break big, intimidating questions into smaller logical steps and
+                approaching mistakes as clues rather than setbacks.
+              </p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal" role="listitem" data-explore-card tabindex="0" aria-expanded="false" style="--delay: 140ms;">
+            <div class="explore-top">
+              <span class="explore-num">03</span>
+              <span class="explore-toggle" aria-hidden="true"></span>
+            </div>
+            <h3 class="explore-title">Understanding computer science fundamentals</h3>
+            <div class="explore-detail">
+              <p>
+                Peeking beneath the surface to see how computers represent information, execute
+                instructions, and connect systems together.
+              </p>
+            </div>
+          </article>
+
+          <article class="explore-card reveal" role="listitem" data-explore-card tabindex="0" aria-expanded="false" style="--delay: 210ms;">
+            <div class="explore-top">
+              <span class="explore-num">04</span>
+              <span class="explore-toggle" aria-hidden="true"></span>
+            </div>
+            <h3 class="explore-title">Exploring artificial intelligence</h3>
+            <div class="explore-detail">
+              <p>
+                Building intuition around how modern AI systems learn from patterns, where they
+                help humans, and where thoughtful judgment matters most.
+              </p>
+            </div>
+          </article>
+
+          <article class="explore-card explore-card--wide reveal" role="listitem" data-explore-card tabindex="0" aria-expanded="false" style="--delay: 280ms;">
+            <div class="explore-top">
+              <span class="explore-num">05</span>
+              <span class="explore-toggle" aria-hidden="true"></span>
+            </div>
+            <h3 class="explore-title">Experimenting with technology and AI tools</h3>
+            <div class="explore-detail">
+              <p>
+                Trying out new tools with a beginner's mind — asking how they fit into everyday
+                learning, creative workflows, and future ideas worth building.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PROJECTS SECTION — EDITABLE PLACEHOLDERS (NO INVENTED PROJECTS)
+         =================================================================== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-index">05 — Projects</span>
+            <h2 class="section-title" id="projects-heading">
+              Things I've Been Exploring<br />
+              <em>&amp; Building</em>
+            </h2>
+          </div>
+          <p class="section-subtitle">
+            I'm just getting started, so these spaces are intentionally reserved for my real
+            projects as I build and document them over time.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- ===============================================================
+               EDIT PROJECT CARD 01:
+               Replace the placeholder title, description, technologies,
+               and href URLs for GitHub and Live Demo when your project is ready.
+               =============================================================== -->
+          <article class="project-card reveal" style="--delay: 0ms;">
+            <div class="project-card-media">
+              <span class="project-slot-badge">Project Slot 01 · Editable</span>
+              <div class="project-art project-art--one" aria-hidden="true">
+                <span class="art-circle"></span>
+                <span class="art-arch"></span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Project Name Placeholder</h3>
+              <p class="project-desc">
+                Add a short description of what you built, what sparked the idea, and what you
+                learned along the way.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" data-placeholder-link="GitHub link" aria-disabled="true">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 19C4.5 20.5 4.5 16.5 3 16M15 21V17.5C15 16.5 15.1 16.1 14.5 15.5C17.3 15.2 20 14.1 20 9.5C20 8.1 19.5 6.9 18.7 6C19 5.2 19 4 18.6 3.2C18.6 3.2 17.6 2.9 15.2 4.5C13.1 3.9 10.9 3.9 8.8 4.5C6.4 2.9 5.4 3.2 5.4 3.2C5 4 5 5.2 5.3 6C4.5 6.9 4 8.1 4 9.5C4 14.1 6.7 15.2 9.5 15.5C8.9 16.1 8.9 16.7 9 17.5V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>GitHub Link</span>
+                </a>
+                <a href="#" class="project-link project-link--accent" data-placeholder-link="Live demo link" aria-disabled="true">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===============================================================
+               EDIT PROJECT CARD 02:
+               Replace the placeholder title, description, technologies,
+               and href URLs for GitHub and Live Demo when your project is ready.
+               =============================================================== -->
+          <article class="project-card reveal" style="--delay: 100ms;">
+            <div class="project-card-media">
+              <span class="project-slot-badge">Project Slot 02 · Editable</span>
+              <div class="project-art project-art--two" aria-hidden="true">
+                <span class="art-oval"></span>
+                <span class="art-dot"></span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Project Name Placeholder</h3>
+              <p class="project-desc">
+                Reserved for an upcoming experiment — perhaps a Python mini-tool, logic exercise,
+                or AI exploration you're proud to share.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Tech 1</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" data-placeholder-link="GitHub link" aria-disabled="true">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 19C4.5 20.5 4.5 16.5 3 16M15 21V17.5C15 16.5 15.1 16.1 14.5 15.5C17.3 15.2 20 14.1 20 9.5C20 8.1 19.5 6.9 18.7 6C19 5.2 19 4 18.6 3.2C18.6 3.2 17.6 2.9 15.2 4.5C13.1 3.9 10.9 3.9 8.8 4.5C6.4 2.9 5.4 3.2 5.4 3.2C5 4 5 5.2 5.3 6C4.5 6.9 4 8.1 4 9.5C4 14.1 6.7 15.2 9.5 15.5C8.9 16.1 8.9 16.7 9 17.5V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>GitHub Link</span>
+                </a>
+                <a href="#" class="project-link project-link--accent" data-placeholder-link="Live demo link" aria-disabled="true">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===============================================================
+               EDIT PROJECT CARD 03:
+               Replace the placeholder title, description, technologies,
+               and href URLs for GitHub and Live Demo when your project is ready.
+               =============================================================== -->
+          <article class="project-card reveal" style="--delay: 200ms;">
+            <div class="project-card-media">
+              <span class="project-slot-badge">Project Slot 03 · Editable</span>
+              <div class="project-art project-art--three" aria-hidden="true">
+                <span class="art-leaf art-leaf--a"></span>
+                <span class="art-leaf art-leaf--b"></span>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Project Name Placeholder</h3>
+              <p class="project-desc">
+                Keep this space open for future collaborations, classroom builds, or creative
+                weekend ideas combining code and curiosity.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Tech 1</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" data-placeholder-link="GitHub link" aria-disabled="true">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 19C4.5 20.5 4.5 16.5 3 16M15 21V17.5C15 16.5 15.1 16.1 14.5 15.5C17.3 15.2 20 14.1 20 9.5C20 8.1 19.5 6.9 18.7 6C19 5.2 19 4 18.6 3.2C18.6 3.2 17.6 2.9 15.2 4.5C13.1 3.9 10.9 3.9 8.8 4.5C6.4 2.9 5.4 3.2 5.4 3.2C5 4 5 5.2 5.3 6C4.5 6.9 4 8.1 4 9.5C4 14.1 6.7 15.2 9.5 15.5C8.9 16.1 8.9 16.7 9 17.5V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>GitHub Link</span>
+                </a>
+                <a href="#" class="project-link project-link--accent" data-placeholder-link="Live demo link" aria-disabled="true">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M6 14L14 6M14 6H7.5M14 6V12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BEYOND TECHNOLOGY GALLERY SECTION
+         =================================================================== -->
+    <section class="section section--linen beyond" id="beyond" aria-labelledby="beyond-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">06 — Beyond Technology</span>
+          <h2 class="section-title" id="beyond-heading">
+            The Creative <em>Side</em>
+          </h2>
+          <p class="section-subtitle">
+            Outside academics, these slower practices keep me observant, patient, and inspired —
+            offering fresh perspectives I bring back to everything I learn.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--cooking reveal" style="--delay: 0ms;">
+            <button
+              type="button"
+              class="gallery-image-btn"
+              data-lightbox-src="assets/images/cooking.jpg"
+              data-lightbox-title="Cooking"
+              data-lightbox-caption="Experimenting with warm flavors, textures, and small comforts — a lot like learning, it takes curiosity and care."
+              aria-label="View Cooking photograph larger"
+            >
+              <img
+                src="assets/images/cooking.jpg"
+                alt="Editorial still life of wholesome homemade cooking with herbs, ceramic bowl, and warm sunlight"
+                loading="lazy"
+                width="640"
+                height="800"
+              />
+              <span class="gallery-zoom-hint" aria-hidden="true">View</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">I.</span>
+              <div>
+                <h3 class="gallery-title">Cooking</h3>
+                <p class="gallery-desc">
+                  Balancing flavors, trying new recipes, and enjoying the quiet rhythm of creating
+                  something warm from scratch.
+                </p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--painting reveal" style="--delay: 120ms;">
+            <button
+              type="button"
+              class="gallery-image-btn"
+              data-lightbox-src="assets/images/painting.jpg"
+              data-lightbox-title="Painting"
+              data-lightbox-caption="Blending soft earthy washes on cotton paper — embracing imperfect strokes and letting ideas unfold naturally."
+              aria-label="View Painting photograph larger"
+            >
+              <img
+                src="assets/images/painting.jpg"
+                alt="Watercolor painting flatlay with earthy sage, olive, and terracotta washes on cotton paper"
+                loading="lazy"
+                width="640"
+                height="800"
+              />
+              <span class="gallery-zoom-hint" aria-hidden="true">View</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">II.</span>
+              <div>
+                <h3 class="gallery-title">Painting</h3>
+                <p class="gallery-desc">
+                  Slowing down with color, texture, and brush strokes — a space to express thoughts
+                  beyond words or code.
+                </p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--sketching reveal" style="--delay: 240ms;">
+            <button
+              type="button"
+              class="gallery-image-btn"
+              data-lightbox-src="assets/images/sketching.svg"
+              data-lightbox-title="Sketching"
+              data-lightbox-caption="Quiet graphite studies in a cream sketchbook — noticing details, light, and proportion one line at a time."
+              aria-label="View Sketching illustration larger"
+            >
+              <img
+                src="assets/images/sketching.svg"
+                alt="Open linen sketchbook illustration with delicate botanical and architectural pencil sketches and wooden pencils"
+                loading="lazy"
+                width="640"
+                height="800"
+              />
+              <span class="gallery-zoom-hint" aria-hidden="true">View</span>
+            </button>
+            <figcaption class="gallery-caption">
+              <span class="gallery-index">III.</span>
+              <div>
+                <h3 class="gallery-title">Sketching</h3>
+                <p class="gallery-desc">
+                  Turning small observations into lines on paper — training patience and a closer
+                  eye for detail.
+                </p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         =================================================================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-wash" aria-hidden="true"></div>
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <span class="section-index">07 — Get in Touch</span>
+              <h2 class="contact-title" id="contact-heading">
+                Let's Connect and Create<br />
+                <em>Something Meaningful.</em>
+              </h2>
+              <p class="contact-text">
+                Whether you want to talk about technology, learning journeys, creative hobbies, or
+                potential ideas to explore together, I'd love to hear from you.
+              </p>
+
+              <div class="contact-cta-row">
+                <button type="button" class="btn btn-primary" id="openContactModal">
+                  <span>Send a Message</span>
+                  <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3.5 6.5L10 11L16.5 6.5M4.5 5H15.5C16.3284 5 17 5.67157 17 6.5V13.5C17 14.3284 16.3284 15 15.5 15H4.5C3.67157 15 3 14.3284 3 13.5V6.5C3 5.67157 3.67157 5 4.5 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button type="button" class="btn btn-subtle" id="copyEmailBtn" data-email="mouliarora07@gmail.com">
+                  <span id="copyEmailLabel">Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- ===============================================================
+                 EDIT CONTACT & SOCIAL PLACEHOLDERS:
+                 Replace the email and URLs below with your real links.
+                 =============================================================== -->
+            <ul class="contact-links" aria-label="Contact and social links">
+              <li>
+                <a href="mailto:mouliarora07@gmail.com" class="social-row">
+                  <span class="social-row-label">Email</span>
+                  <span class="social-row-value">mouliarora07@gmail.com</span>
+                  <span class="social-row-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/mouli-arora-/" target="_blank" rel="noopener noreferrer" class="social-row">
+                  <span class="social-row-label">LinkedIn</span>
+                  <span class="social-row-value">linkedin.com/in/mouli-arora-</span>
+                  <span class="social-row-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/mouliarora" target="_blank" rel="noopener noreferrer" class="social-row">
+                  <span class="social-row-label">GitHub</span>
+                  <span class="social-row-value">github.com/mouliarora</span>
+                  <span class="social-row-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/itsmouli13/" target="_blank" rel="noopener noreferrer" class="social-row">
+                  <span class="social-row-label">Instagram</span>
+                  <span class="social-row-value">@itsmouli13</span>
+                  <span class="social-row-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-tagline">Made with curiosity &amp; creativity by <strong>Mouli Arora</strong>.</p>
+        <p class="footer-copy">&copy; <span id="currentYear">2026</span> Mouli Arora · B.Tech CS &amp; AI</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#exploring">Exploring</a>
+        <a href="#projects">Projects</a>
+        <a href="#beyond">Beyond Tech</a>
+      </nav>
+
+      <div class="footer-socials" aria-label="Footer social links">
+        <a href="mailto:mouliarora07@gmail.com" aria-label="Email">Email</a>
+        <a href="https://www.linkedin.com/in/mouli-arora-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/mouliarora" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com/itsmouli13/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CONTACT MODAL (accessible mailto draft composer)
+       ===================================================================== -->
+  <div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeContactModal" aria-label="Close message dialog">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <span class="section-index">Say Hello</span>
+      <h3 class="modal-title" id="modalTitle">Send a note to Mouli</h3>
+      <p class="modal-subtitle">
+        Fill in a quick message below and it will open neatly in your email app.
+      </p>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-field">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="name" placeholder="e.g., Ananya" required />
+        </div>
+        <div class="form-field">
+          <label for="senderEmail">Your Email</label>
+          <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-field">
+          <label for="senderMessage">Message</label>
+          <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Mouli, I'd love to connect about..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn--full">Open in Email App</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       GALLERY LIGHTBOX (for Beyond Technology photographs)
+       ===================================================================== -->
+  <div class="lightbox-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="closeLightbox" aria-label="Close photograph viewer">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightboxImg" />
+      </div>
+      <div class="lightbox-meta">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle notification toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- Main Script -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
